@@ -1,0 +1,13 @@
+programming languages:
+    python
+    javascript
+    c++
+
+foreign languages:
+    French
+
+python - strong
+javascript - strong
+c++ - weak
+ 
+languages i know
